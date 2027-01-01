@@ -1,6 +1,16 @@
-# Awesome-Workspace-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Workspace Management - Unified Endpoint Management, Identity Governance &amp; Self-Hosted Workspace Platforms" width="100%"/>
+</p>
 
-## Top Workspace Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome Workspace Management
+
+## 🌐 Top Workspace Management, UEM & Identity Governance Ecosystem
 
 
 
@@ -28,117 +38,62 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#open-source-github-projects)
+- [🤝 How to Contribute](#how-to-contribute)
+- [⚠️ Disclaimer](#disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global Unified Endpoint Management (UEM) and digital workspace management market is estimated at **$12B–$15B+ annually**, driven by hybrid work, zero-trust security mandates, and bring-your-own-device (BYOD) adoption. The sector is **moderately fragmented**: hyperscalers like Microsoft and Google dominate bundled productivity and identity-linked endpoint control, while specialized platforms (Jamf, Kandji, Rippling, Citrix) capture deep OS-specific, HR-integrated, and virtualized workspace segments.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[VMware Workspace ONE](https://www.vmware.com/)**  
-
-  **Unified endpoint management with identity and access integration**—combines UEM, identity (Workspace ONE Access), and productivity apps. **Best for**: enterprises wanting device and identity management from one vendor—accepting Broadcom licensing changes.
-
-
-
-- **[Microsoft Intune](https://www.microsoft.com/en-us/security/business/endpoint-management/microsoft-intune)**  
-
-  **Cloud-based endpoint management**—device enrollment, compliance policies, app protection, and conditional access integration with Entra ID. **Best for**: Microsoft-centric organizations wanting UEM integrated with their identity and security stack.
-
-
-
-- **[Citrix Workspace](https://www.citrix.com/)**  
-
-  **Digital workspace platform**—virtual apps, desktops, and secure access with microapp and content collaboration. **Best for**: organizations delivering virtualized workspaces—accepting Citrix's transition to cloud-first.
+| Platform | Description | Best For | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Intune](https://www.microsoft.com/en-us/security/business/endpoint-management/microsoft-intune)** | Cloud-based endpoint management—device enrollment, compliance policies, app protection, and conditional access with Entra ID. | Microsoft-centric organizations wanting UEM integrated with their security stack | Starts at $8/user/mo (Plan 1) | 30-day free trial (up to 25 licenses) | ~$3T+ market cap (Microsoft) |
+| **[Google Workspace](https://workspace.google.com/)** | Productivity suite with admin controls—endpoint verification, context-aware access, and DLP across Gmail, Drive, and Meet. | Organizations standardized on Google's productivity stack | Starts at $7/user/mo (Business Starter) | 14-day free trial (up to 10 users) | ~$2T+ market cap (Alphabet) |
+| **[Rippling](https://www.rippling.com/)** | Unified HR, IT, and finance platform—device assignment, app access rules, and identity governance tied to employee records. | Companies wanting IT management integrated with HR and payroll | Starts at $8/user/mo (base platform) | Guided demo via sales | $16.8B valuation ($1B ARR) |
+| **[Notion](https://www.notion.com/)** | All-in-one workspace for docs, wikis, and projects—flexible knowledge and project collaboration platform. | Teams wanting a flexible knowledge and project workspace | Starts at $10/seat/mo (Plus, billed annually) | Free forever for solo users (10 guests, 5 MB upload) | $11B valuation ($750M+ ARR) |
+| **[Cohesity](https://www.cohesity.com/)** | Data management with workspace capabilities—backup, recovery, and data governance across workloads. | Organizations needing data protection integrated with workspace management | Starts at ~$200/TB/yr (capacity-based DPaaS) | 30-day free trial via sales/cloud marketplace | $7.5B valuation ($1.5B+ rev) |
+| **[VMware Workspace ONE](https://www.vmware.com/)** | Unified endpoint management with identity and access integration—combines UEM, Workspace ONE Access, and productivity apps. | Enterprises wanting device and identity management from one vendor | Starts at $3/user/mo (Employee Essentials); $9.45/user/mo (UEM) | Evaluation/PoC trial via Omnissa sales | $4B valuation (Omnissa spinoff) |
+| **[Citrix Workspace](https://www.citrix.com/)** | Digital workspace platform—virtual apps, desktops, and secure access with microapp and content collaboration. | Organizations delivering virtualized workspaces | Starts at $10/user/mo (Citrix DaaS Standard) | Guided PoC/demo via Citrix sales | ~$1.5B+ est. rev (Cloud Software Group) |
+| **[JumpCloud](https://jumpcloud.com/)** | Directory-as-a-service with device management—identity, SSO, MDM, and RADIUS in one platform. | SMBs wanting identity and device management without Active Directory | Starts at $9/user/mo (Device Management) | 30-day free trial | $2.6B valuation ($100M+ ARR) |
+| **[Jamf Pro](https://www.jamf.com/)** | Apple-focused endpoint management—zero-touch deployment, patch management, compliance, and app lifecycle for macOS/iOS/iPadOS. | Apple-centric organizations wanting deep macOS management | Starts at $4/device/mo (Jamf Now); $12.50/device/mo (Mac) | 14-day free trial (Jamf Now: 3 devices free forever) | $2.2B valuation ($690M rev) |
+| **[Kandji](https://www.kandji.io/)** | Modern Apple device management—automated onboarding, patching, compliance blueprints, and security controls. | Apple-first teams wanting a modern Jamf alternative | Starts at $3.20/Mac/mo; $1.60/iOS device/mo | 14-day free trial + virtual Showroom | $850M valuation ($65M+ ARR) |
 
 
 
-- **[Jamf Pro](https://www.jamf.com/)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **Apple-focused endpoint management**—zero-touch deployment, patch management, compliance, and app lifecycle for macOS, iOS, and iPadOS. **Best for**: Apple-centric organizations wanting deep macOS management—accepting Apple-only scope.
-
-
-
-- **[Kandji](https://www.kandji.io/)**  
-
-  **Modern Apple device management**—automated onboarding, patching, compliance blueprints, and security controls. **Best for**: Apple-first teams wanting a modern Jamf alternative.
-
-
-
-- **[JumpCloud](https://jumpcloud.com/)**  
-
-  **Directory-as-a-service with device management**—identity, SSO, MDM, and RADIUS in one platform. **Best for**: SMBs wanting identity and device management without Active Directory.
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  **Unified HR, IT, and finance platform**—device assignment, app access rules, and identity governance tied to the employee record. **Best for**: companies wanting IT management integrated with HR and payroll.
-
-
-
-- **[Google Workspace](https://workspace.google.com/)**  
-
-  **Productivity suite with admin controls**—endpoint verification, context-aware access, and DLP across Gmail, Drive, and Meet. **Best for**: organizations standardized on Google's productivity stack.
-
-
-
-- **[Notion](https://www.notion.com/)**  
-
-  **All-in-one workspace for docs, wikis, and projects**—not device management, but included as a workspace collaboration platform. **Best for**: teams wanting a flexible knowledge and project workspace.
-
-
-
-- **[Cohesity](https://www.cohesity.com/)**  
-
-  **Data management with workspace capabilities**—backup, recovery, and data governance across workloads. **Best for**: organizations needing data protection integrated with workspace management.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Keycloak](https://github.com/keycloak/keycloak)**  
-
-  **Open-source identity and access management**—SAML 2.0, OIDC, LDAP/AD federation, fine-grained authorization, and admin audit logs. **Best for**: teams wanting a proven IdP as the identity foundation for workspace access—accepting that it is not a device management platform.
-
-
-
-- **[osquery](https://github.com/osquery/osquery)**  
-
-  **SQL-powered endpoint visibility and policy enforcement**—query devices like a database across macOS, Linux, and Windows. **Best for**: security teams wanting endpoint telemetry and compliance checks—accepting that it is visibility, not full UEM.
-
-
-
-- **[Headscale](https://github.com/juanfont/headscale)**  
-
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
   **Self-hosted Tailscale control server**—WireGuard mesh networking with ACLs for workspace connectivity. **Best for**: teams wanting self-hosted mesh VPN for remote workspace access.
 
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  **Open-source identity and access management**—SAML 2.0, OIDC, LDAP/AD federation, fine-grained authorization, and admin audit logs. **Best for**: teams wanting a proven IdP as the identity foundation for workspace access—accepting that it is not a device management platform.
 
-
-- **[NetBird](https://github.com/netbirdio/netbird)**  
-
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   **Zero Trust networking with SSO and granular access controls**—self-hostable WireGuard overlay. **Best for**: teams wanting self-hosted Zero Trust network access for workspace resources.
 
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+  **Open-source authentication and authorization server**—FIDO2 WebAuthn and OpenID Connect companion for reverse proxies. **Best for**: teams building a self-hosted workspace access stack around existing proxies.
 
+- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  **Flexible open-source Identity Provider (IdP)**—supports OAuth2/OIDC, SAML, LDAP, and SCIM provisioning with customizable authentication flows. **Best for**: teams wanting a modern self-hosted alternative to Okta or Entra ID.
 
-### Additional Strong Open-Source Options
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+  **SQL-powered endpoint visibility and policy enforcement**—query devices like a database across macOS, Linux, and Windows. **Best for**: security teams wanting endpoint telemetry and compliance checks—accepting that it is visibility, not full UEM.
 
+- **[Fleet](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+  **Open-source device management and osquery platform**—provides cross-platform MDM, vulnerability management, and GitOps-driven endpoint policies. **Best for**: engineering and security teams wanting open-source MDM built on osquery.
 
-
-- **Pomerium** — Identity-aware reverse proxy providing clientless access to internal workspace apps—per-request OIDC/SAML authorization. **Best for**: teams wanting Zero Trust access to HTTP applications.
-
-- **Authelia** — Open-source authentication and authorization server with FIDO2 WebAuthn and OpenID Connect—companion for reverse proxies. **Best for**: teams building a self-hosted workspace access stack around existing proxies.
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+  **Identity-aware reverse proxy**—clientless Zero Trust access to internal workspace apps with per-request OIDC/SAML authorization. **Best for**: teams wanting Zero Trust access to HTTP applications.
 
 
 
@@ -146,7 +101,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -164,7 +119,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -178,8 +133,16 @@ Star the repo if you find it useful!
 
 
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Workspace-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Workspace-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Workspace Management**! If you found this curated list helpful, please consider **starring, forking, and sharing** the repository with your team and community.
+
+☕ **Buy me a coffee / Sponsor:** [Support on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
 ---
 
-
-
-**Made for IT administrators, security engineers, and platform teams evaluating workspace management and unified endpoint infrastructure.**
+**Made for IT administrators, security engineers, and platform teams evaluating workspace management, MDM, and unified endpoint infrastructure.**
