@@ -71,28 +71,28 @@ The global Unified Endpoint Management (UEM) and digital workspace management ma
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub_Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
   **Self-hosted Tailscale control server**—WireGuard mesh networking with ACLs for workspace connectivity. **Best for**: teams wanting self-hosted mesh VPN for remote workspace access.
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   **Open-source identity and access management**—SAML 2.0, OIDC, LDAP/AD federation, fine-grained authorization, and admin audit logs. **Best for**: teams wanting a proven IdP as the identity foundation for workspace access—accepting that it is not a device management platform.
 
-- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub_Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   **Zero Trust networking with SSO and granular access controls**—self-hostable WireGuard overlay. **Best for**: teams wanting self-hosted Zero Trust network access for workspace resources.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   **Open-source authentication and authorization server**—FIDO2 WebAuthn and OpenID Connect companion for reverse proxies. **Best for**: teams building a self-hosted workspace access stack around existing proxies.
 
-- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   **Flexible open-source Identity Provider (IdP)**—supports OAuth2/OIDC, SAML, LDAP, and SCIM provisioning with customizable authentication flows. **Best for**: teams wanting a modern self-hosted alternative to Okta or Entra ID.
 
-- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   **SQL-powered endpoint visibility and policy enforcement**—query devices like a database across macOS, Linux, and Windows. **Best for**: security teams wanting endpoint telemetry and compliance checks—accepting that it is visibility, not full UEM.
 
-- **[Fleet](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[Fleet](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   **Open-source device management and osquery platform**—provides cross-platform MDM, vulnerability management, and GitOps-driven endpoint policies. **Best for**: engineering and security teams wanting open-source MDM built on osquery.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   **Identity-aware reverse proxy**—clientless Zero Trust access to internal workspace apps with per-request OIDC/SAML authorization. **Best for**: teams wanting Zero Trust access to HTTP applications.
 
 
